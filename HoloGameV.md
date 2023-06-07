@@ -64,5 +64,5 @@ The graphic interface designer will be responsible for designing the graphic int
    - Priority: High
    - Duration: 10 weeks
 
-#### 3.2. Terminski plan projekta
+#### 3.2. Project schedule
 [![Gantogram](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/project_planer.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/project_planer.png)
