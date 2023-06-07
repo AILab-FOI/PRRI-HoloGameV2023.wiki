@@ -1,6 +1,24 @@
 ## About the project
 The goal of the project is to establish a platform for playing video games on a volumetric monitor. The games will be played using a developed mobile web application, featuring a joystick emulation where controllers will be connected to the platform via a WiFi network. Additionally, gesture-based controls will be developed, allowing users to control the game through gestures and poses using sensors and machine learning. The platform will be built as an application for the Raspbian OS, with a retro 80s-inspired design. Targeting students and visitors of the university where the console will be located, the system consists of a computer (Raspbian OS), volumetric monitor, sensors, and the user's mobile device as hardware components. The software components include the platform for game selection and execution, a website featuring the joystick interface for gameplay, and the actual games installed on the system.
 
+## Project Objectives and Acceptance Criteria
+Project Objectives:
+• Development of a platform for running and playing games on a volumetric monitor.
+• Development of a website for controlling games via a mobile device.
+• Development of a gesture control system for game interaction.
+
+Expected Outputs:
+• Platform for running and playing games on a volumetric monitor, compatible with Raspbian OS and designed in a retro style (80s).
+• Website that launches when a mobile phone connects to the WiFi hotspot and simulates a joystick for game control.
+• System using a camera to recognize the player standing in front of it, enabling game control through gestures and/or poses.
+• Documentation explaining the platform implementation using UML diagrams.
+
+Acceptance Criteria:
+• The platform is designed in a retro 80s style.
+• The platform is activated when a person stands in front of it using camera vision.
+• When connecting a mobile device to the platform's WiFi network, the mobile device automatically opens the web page with the controller.
+• Each selected game starts within 30 seconds, and there is no need to adjust additional settings within the game itself, such as resolution or controls.
+
 ## Project team
 Name | Role 
 ------------  | ------------------- |
