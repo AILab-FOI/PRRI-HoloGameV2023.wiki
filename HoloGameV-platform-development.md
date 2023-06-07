@@ -3,21 +3,21 @@ The goal of the project is to establish a platform for playing video games on a 
 
 ## Project Objectives and Acceptance Criteria
 Project Objectives:
-• Development of a platform for running and playing games on a volumetric monitor.
-• Development of a website for controlling games via a mobile device.
-• Development of a gesture control system for game interaction.
+* Development of a platform for running and playing games on a volumetric monitor.
+* Development of a website for controlling games via a mobile device.
+* Development of a gesture control system for game interaction.
 
 Expected Outputs:
-• Platform for running and playing games on a volumetric monitor, compatible with Raspbian OS and designed in a retro style (80s).
-• Website that launches when a mobile phone connects to the WiFi hotspot and simulates a joystick for game control.
-• System using a camera to recognize the player standing in front of it, enabling game control through gestures and/or poses.
-• Documentation explaining the platform implementation using UML diagrams.
+* Platform for running and playing games on a volumetric monitor, compatible with Raspbian OS and designed in a retro style (80s).
+* Website that launches when a mobile phone connects to the WiFi hotspot and simulates a joystick for game control.
+* System using a camera to recognize the player standing in front of it, enabling game control through gestures and/or poses.
+* Documentation explaining the platform implementation using UML diagrams.
 
 Acceptance Criteria:
-• The platform is designed in a retro 80s style.
-• The platform is activated when a person stands in front of it using camera vision.
-• When connecting a mobile device to the platform's WiFi network, the mobile device automatically opens the web page with the controller.
-• Each selected game starts within 30 seconds, and there is no need to adjust additional settings within the game itself, such as resolution or controls.
+* The platform is designed in a retro 80s style.
+* The platform is activated when a person stands in front of it using camera vision.
+* When connecting a mobile device to the platform's WiFi network, the mobile device automatically opens the web page with the controller.
+* Each selected game starts within 30 seconds, and there is no need to adjust additional settings within the game itself, such as resolution or controls.
 
 ## Project team
 Name | Role 
@@ -41,43 +41,43 @@ The graphic interface designer will be responsible for designing the graphic int
 
 ## Project plan
 #### Work packets
-• Project Management (Matija Karaula)
+* Project Management (Matija Karaula)
    - Priority: High
    - Duration: 13 weeks
 
-• Platform Design (Tara Nikolić)
+* Platform Design (Tara Nikolić)
    - Priority: High
    - Duration: 2 weeks
 
-• Design Implementation (Tim Juić)
+* Design Implementation (Tim Juić)
    - Priority: Medium
    - Duration: 2 weeks
 
-• Platform Development (Vilim Trakoštanec, Ivo Rošić, David Minđek, Nikola Pleić)
+* Platform Development (Vilim Trakoštanec, Ivo Rošić, David Minđek, Nikola Pleić)
    - Priority: High
    - Duration: 10 weeks
 
-• Controller Implementation (Matija Kljaić)
+* Controller Implementation (Matija Kljaić)
    - Priority: High
    - Duration: 2 weeks
 
-• Gesture Control Implementation (Noa Midžić)
+* Gesture Control Implementation (Noa Midžić)
    - Priority: High
    - Duration: 4 weeks
 
-• Maintenance System Development (Matija Štefanec, Antonia Galinec)
+* Maintenance System Development (Matija Štefanec, Antonia Galinec)
    - Priority: Medium
    - Duration: 2 weeks
 
-• Sensor System Implementation (Stella Miketek)
+* Sensor System Implementation (Stella Miketek)
    - Priority: Medium
    - Duration: 3 weeks
 
-• Testing (Matija Dokmanović)
+* Testing (Matija Dokmanović)
    - Priority: High
    - Duration: 9 weeks
 
-• Documentation (Matija Karaula, Karlo Kranjčina)
+* Documentation (Matija Karaula, Karlo Kranjčina)
    - Priority: High
    - Duration: 10 weeks
 
