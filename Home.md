@@ -84,3 +84,10 @@ The graphic interface designer will be responsible for designing the graphic int
 
 #### Project schedule
 [![Gantogram](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/project_planer.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/project_planer.png)
+
+# References
+## Captive portal solution
+   Base setup of captive portal solution and wireless AP has been taken from [Captive Portal & Access Point setup](https://github.com/Splines/raspi-captive-portal) - Copyright (c) 2022-23 Splines.
+
+   For the purposes of this project, the AP configuration has been changed to use a different IP range, server port and network name.
+   It has also been changed to an open network so it does not require a password to connect and it is running a custom node server for serving the html page.
