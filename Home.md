@@ -33,7 +33,7 @@ Noa Midžić |Implementation of controls using gestures
 Stella Miketek | Installation and implementation of sensors
 David Minđek | Implementation of WiFi access point
 Tara Nikolić | User interface design
-Nikola PLeić | Implementation of WiFi access point
+Nikola Pleić | Implementation of WiFi access point
 Ivo Rošić | Platform implementation
 Vilim Trakoštanec | Platform implementation
 Matija Štefanec | Implementation of the update system
