@@ -25,7 +25,7 @@
 [![Functionalities](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/functionalities.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/functionalities.png)
 
 ## Controller Design
-[![Controller Design]()]()
+[![Controller Design](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Controller%20Design/Artboard%201.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Controller%20Design/Artboard%201.png)
 ### Background options
 [![Background options]()]()
 
