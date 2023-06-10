@@ -30,36 +30,30 @@
 [![Background options]()]()
 
 ## Interface Design
-[![Interface Design]()]()
+[![Interface Design](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Interface/interface_design.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Interface/interface_design.png)
 ### Credits
 [![Credits]()]()
 
-## Design Implementation
-[![Design Implementation]()]()
-
-## Controller Implementation
-[![Controller Implementation]()]()
-
 ## Platform Development
-[![Platform Development]()]()
+[![Platform Development](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/platform_development_seq_diag.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/platform_development_seq_diag.png)
 
 ## Sensor System
 [![Sensor System]()]()
 
 ## Gesture Implementation
-[![Gesture Implementation]()]()
+[![Gesture Implementation](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Gesture%20Control%20Implementation/gesture_implementation_seq_diag.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Gesture%20Control%20Implementation/gesture_implementation_seq_diag.png)
 
 ## Game Installation and Testing
 [![Game Installation and Testing]()]()
 
 ## Update System
-[![Update System]()]()
+[![Update System](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Maintenance%20System%20Development/update_system_seq_diag.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Maintenance%20System%20Development/update_system_seq_diag.png)
 
 ## WiFi Access Point
-[![WiFi Access Point]()]()
+[![WiFi Access Point](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/access_point.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/access_point.png)
 
 ## Timeout System
-[![Timeout System]()]()
+[![Timeout System](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/timeout_system.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/timeout_system.png)
 
 ## Queue System
-[![Queue System]()]()
+[![Queue System](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/queue_system.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/queue_system.png)
