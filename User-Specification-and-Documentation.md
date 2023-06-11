@@ -26,25 +26,15 @@
 
 ## Controller Design
 [![Controller Design](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Controller%20Design/Artboard%201.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Controller%20Design/Artboard%201.png)
-### Background options
-[![Background options]()]()
 
 ## Interface Design
 [![Interface Design](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Interface/interface_design.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Interface/interface_design.png)
-### Credits
-[![Credits]()]()
 
 ## Platform Development
 [![Platform Development](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/platform_development_seq_diag.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/platform_development_seq_diag.png)
 
-## Sensor System
-[![Sensor System]()]()
-
 ## Gesture Implementation
 [![Gesture Implementation](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Gesture%20Control%20Implementation/gesture_implementation_seq_diag.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Gesture%20Control%20Implementation/gesture_implementation_seq_diag.png)
-
-## Game Installation and Testing
-[![Game Installation and Testing]()]()
 
 ## Update System
 [![Update System](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Maintenance%20System%20Development/update_system_seq_diag.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Maintenance%20System%20Development/update_system_seq_diag.png)
