@@ -41,11 +41,11 @@ Through this wiki page we want to visually display documentation for the design 
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Interface/interface_design.png" width="800" height="350">
 
 ## Platform Development
-<li> Platform Development is a core activity that brings HoloGameV Platform to life. <br>
+<li> Platform Development is a core activity that brings HoloGameV Platform to life. Here is the sequence diagram showing off interaction between different parts of the platform. <br>
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/platform_development_seq_diag.png" width="700" height="400">
 
 ## Gesture Implementation
-<li> Gesture Implementation <br>
+<li> The platform interface will be managed not only with the controller, but with gestures. In the image bellow, interaction inside the Gesture System is displayed with the sequence diagram. <br>
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Gesture%20Control%20Implementation/gesture_implementation_seq_diag.png" width="700" height="400">
 
 ## Update System
