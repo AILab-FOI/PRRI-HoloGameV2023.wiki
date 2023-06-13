@@ -37,13 +37,15 @@ Through this wiki page we want to visually display documentation for the design 
 [![Interface Design](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Interface/interface_design.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Interface/interface_design.png)
 
 ## Platform Development
-[![Platform Development](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/platform_development_seq_diag.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/platform_development_seq_diag.png)
+<li> Platform Development is core activity that brings HoloGameV Platform to life. <br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/platform_development_seq_diag.png" width="700" height="400">
 
 ## Gesture Implementation
 [![Gesture Implementation](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Gesture%20Control%20Implementation/gesture_implementation_seq_diag.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Gesture%20Control%20Implementation/gesture_implementation_seq_diag.png)
 
 ## Update System
-[![Update System](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Maintenance%20System%20Development/update_system_seq_diag.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Maintenance%20System%20Development/update_system_seq_diag.png)
+<li> Update System is included in core systems that ensures the HoloGameV Platform is always up to date and brings new features and better experience for our players. Sequence diagram for Update System is on the image bellow. <br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Maintenance%20System%20Development/update_system_seq_diag.png" width="700" height="400">
 
 ## WiFi Access Point
 [![WiFi Access Point](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/access_point.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/access_point.png)
