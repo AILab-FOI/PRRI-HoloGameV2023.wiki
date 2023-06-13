@@ -1,14 +1,20 @@
+Through this wiki page we want to visually display documentation for the design and implementation of the HoloGameV platform, as well as various systems like Update System, Timeout System and Queue System, that are part of the solution.
+
 ## Platform Design
-[![Value proposition canvas](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/platform_design_specification.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/platform_design_specification.png)
+<li> In this next image, different features and tasks are shown that the HoloGameV Platform can provide. It also displays various benefits and challenges of the solution. <br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/platform_design_specification.png" width="600" height="450">
+
 ### Value proposition canvas
-[![Value proposition canvas](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/value_proposition_canvas.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/value_proposition_canvas.png)
+<li> Value proposition canvas gives us the visual presentation of benefits that the customer of our project can get, but also some challenges described in the previous image. <br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/value_proposition_canvas.png" width="900" height="600">
 
 ### Personas
-[![Persona 1](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_1.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_1.png)
+<li> Using Personas, we will describe possible players for our platform. <br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_1.png" width="700" height="400">
 
-[![Persona 2](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_2.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_1.png)
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_2.png" width="700" height="400">
 
-[![Persona 3](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_3.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_1.png)
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_3.png" width="700" height="400">
 
 ### User stories
 [![User story 1](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_1.png)](https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_1.png)
