@@ -17,31 +17,31 @@ Through this wiki page we want to visually display documentation for the design 
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_3.png" width="650" height="400">
 
 ### User stories
-<li> These are some of the User stories for our platform. <br>
+<li> Through the use of User stories we try to capture what we think players want from HoloGameV. <br>
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_1.png" width="600" height="250"> <br>
 
-<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_2.png" width="400" height="350"> <br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_2.png" width="350" height="350"> <br>
 
-<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_3.png" width="400" height="350"> <br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_3.png" width="350" height="350"> <br>
 
-<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_4.png" width="400" height="350"> <br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_4.png" width="350" height="350"> <br>
 
-<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_5.png" width="400" height="350">
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_5.png" width="350" height="350">
 
 ### Functionalities
-<li> Functionalities <br>
+<li> In the image bellow, functionalities of the platform are described. We want to achieve these functionalities while implementing our platform. <br>
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/functionalities.png" width="900" height="400">
 
 ## Controller Design
-<li> Controller Design <br>
+<li> Controller Design is made in the 80s retro style with basic buttons for controlling the interface and controlling the characters in the games. <br>
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Controller%20Design/Artboard%201.png" width="750" height="350">
 
 ## Interface Design
-<li> Interface Design <br>
+<li> Recognizable 80s retro style is visible not just in Controller, but in the Interface Design as well. <br>
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Interface/interface_design.png" width="800" height="350">
 
 ## Platform Development
-<li> Platform Development is core activity that brings HoloGameV Platform to life. <br>
+<li> Platform Development is a core activity that brings HoloGameV Platform to life. <br>
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/platform_development_seq_diag.png" width="700" height="400">
 
 ## Gesture Implementation
@@ -54,12 +54,12 @@ Through this wiki page we want to visually display documentation for the design 
 
 ## WiFi Access Point
 <li> WiFi Access Point <br>
-<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/access_point.png" width="575" height="400">
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/access_point.png" width="525" height="350">
 
 ## Timeout System
 <li> Timeout System <br>
-<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/timeout_system.png" width="600" height="400">
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/timeout_system.png" width="550" height="350">
 
 ## Queue System
 <li> Queue System <br>
-<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/queue_system.png" width="650" height="400">
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/queue_system.png" width="550" height="350">
