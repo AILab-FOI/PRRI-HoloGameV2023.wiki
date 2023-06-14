@@ -53,13 +53,13 @@ Through this wiki page we want to visually display documentation for the design 
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Maintenance%20System%20Development/update_system_seq_diag.png" width="600" height="400">
 
 ## WiFi Access Point
-<li> WiFi Access Point <br>
+<li> Using this image, behind the scenes work of a WiFi Access Point is displayed. <br>
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/access_point.png" width="525" height="350">
 
 ## Timeout System
-<li> Timeout System <br>
+<li> Timeout System is an important part of HoloGameV Platform which allows players that are waiting in queue start playing if connected player didn't have any input in some time interval. <br>
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/timeout_system.png" width="550" height="350">
 
 ## Queue System
-<li> Queue System <br>
+<li> Queue System organizes queue for players which are waiting to play on the platform. Here is the visual representation of the Queue System. <br>
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20Development/queue_system.png" width="550" height="350">
