@@ -9,22 +9,28 @@ Through this wiki page we want to visually display documentation for the design 
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/value_proposition_canvas.png" width="800" height="500">
 
 ### Personas
-- Using Personas, we will describe possible players for our platform. <br>
-<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_1.png" width="650" height="400"> <br>
+- Using Personas, we will describe possible players for our platform.
+<br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_1.png" width="650" height="400">
 
-<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_2.png" width="650" height="400"> <br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_2.png" width="650" height="400">
 
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/persona_3.png" width="650" height="400">
 
 ### User stories
-- Through the use of User stories we try to capture what we think players want from HoloGameV. <br>
-<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_1.png" width="600" height="250"> <br>
+- Through the use of User stories we try to capture what we think players want from HoloGameV. 
+<br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_1.png" width="600" height="250"> 
+<br>
 
-<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_2.png" width="350" height="350"> <br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_2.png" width="350" height="350"> 
+<br>
 
-<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_3.png" width="350" height="350"> <br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_3.png" width="350" height="350"> 
+<br>
 
-<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_4.png" width="350" height="350"> <br>
+<img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_4.png" width="350" height="350"> 
+<br>
 
 <img src="https://github.com/AILab-FOI/PRRI-HoloGameV2023/blob/master-docs/Documentation/Platform%20design/Documentation/us_5.png" width="350" height="350">
 
